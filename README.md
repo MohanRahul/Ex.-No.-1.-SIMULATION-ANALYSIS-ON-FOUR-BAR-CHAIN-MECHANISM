@@ -26,7 +26,7 @@
 ###   4. With D as centre, CD = 80 mm draw another arc 
 ###   5. Join BC and DC 
 ### Thus the displacement & velocity analysis for the given four bar chain mechanism is simulated
-## OUTPUR:
+## OUTPUT:
 <img width="977" height="482" alt="Screenshot 2026-12-03 100536" src="https://github.com/user-attachments/assets/f2e9d58f-b631-4580-855a-d7fb1dfb652a" />
 <img width="968" height="567" alt="Screenshot 2026-12-03 100530" src="https://github.com/user-attachments/assets/b5ff6870-74a7-4bca-84c9-4a56147cb62f" />
 <img width="963" height="642" alt="Screenshot 2026-12-03 100518" src="https://github.com/user-attachments/assets/b54692ab-4e17-4695-ae43-4f0e8ca3e214" />

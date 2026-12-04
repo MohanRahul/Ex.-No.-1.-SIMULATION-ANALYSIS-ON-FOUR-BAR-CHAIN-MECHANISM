@@ -11,7 +11,7 @@
 ![image](https://github.com/Sellakumar1987/Ex.-No.-1.-SIMULATION-ANALYSIS-ON-FOUR-BAR-CHAIN-MECHANISM/assets/113594316/03952954-387e-4fd3-a1a0-a8dd4b82ae07)
 
 ## REQUIREMENTS:
-###  ●	visual lab software
+###  ●	virtual lab software
 ###  ●	Processor: Minimum 1.5 GHz
 ###  ●	RAM: Minimum 512 MB
 ###  ●	Operating System: Windows XP, Windows Vista, Windows 7, Windows 8 or higher.
@@ -25,7 +25,7 @@
 ###   3. With B as centre, BC = AD = 80mm draw an arc 
 ###   4. With D as centre, CD = 80 mm draw another arc 
 ###   5. Join BC and DC 
-### Thus the displacement & velocity analysis for the given four bar chain mechanism is simulated
+### Thus is done by virtual lab software
 ## OUTPUT:
 <img width="977" height="482" alt="Screenshot 2026-12-03 100536" src="https://github.com/user-attachments/assets/f2e9d58f-b631-4580-855a-d7fb1dfb652a" />
 <img width="968" height="567" alt="Screenshot 2026-12-03 100530" src="https://github.com/user-attachments/assets/b5ff6870-74a7-4bca-84c9-4a56147cb62f" />
